@@ -12,10 +12,9 @@ New versions install themselves, so you only download it once. Not made by or co
 
 The maker of this app can see which version you use and your Whatnot username, send messages, harmless jokes and music to the app, and block a PC. Your internet address itself is never shown, only a short code for it. Jokes and music can be switched off in Settings.
 
-## New in version 1.8
+## New in version 1.9
 
-- New: your giveaways on your phone. Click Connect phone, scan the code once, then tap a giveaway to open the live
-- Your phone can buzz when a good giveaway starts, and you pick the sections
-- Copy a username on your phone with one tap
-- The phone link changes every time the app opens. Your phone keeps working by itself
-- The list goes to your phone through the dev's Cloudflare page, scrambled so only your phone can read it
+- Your phone now has everything the app has: search, filters, sorting, every section and all your settings
+- New on your phone: Join stream takes you straight into the live, and Copy copies the username
+- Change a setting or hide a seller on your phone and your PC uses it too
+- Phone pages that are open update themselves from now on. Just this once, close yours and open it again
