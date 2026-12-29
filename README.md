@@ -12,10 +12,10 @@ New versions install themselves, so you only download it once. Not made by or co
 
 The maker of this app can see which version you use and your Whatnot username, send messages, harmless jokes and music to the app, and block a PC. Your internet address itself is never shown, only a short code for it. Jokes and music can be switched off in Settings.
 
-## New in version 1.7
+## New in version 1.8
 
-- Updates now only come when the dev sends one, the app doesn't look for them by itself any more
-- New: the boss duck. When it shows up, everyone with the app open clicks it down together
-- The dev can show a banner at the top, for example when Whatnot is down
-- The dev can play music or cover the app with a message for a while. Music and jokes can be switched off in Settings
-- The dev can block a PC. For that, the app tells the dev your Whatnot name and a short code for your PC and your internet
+- New: your giveaways on your phone. Click Connect phone, scan the code once, then tap a giveaway to open the live
+- Your phone can buzz when a good giveaway starts, and you pick the sections
+- Copy a username on your phone with one tap
+- The phone link changes every time the app opens. Your phone keeps working by itself
+- The list goes to your phone through the dev's Cloudflare page, scrambled so only your phone can read it
