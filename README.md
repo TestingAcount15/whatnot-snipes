@@ -12,9 +12,12 @@ New versions install themselves, so you only download it once. Not made by or co
 
 The maker of this app can see which version you use and your Whatnot username, send messages, harmless jokes and music to the app, and block a PC. Your internet address itself is never shown, only a short code for it. Jokes and music can be switched off in Settings.
 
-## New in version 1.9
+Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and decides which PCs may join. You can switch it off in Settings under "Working together".
 
-- Your phone now has everything the app has: search, filters, sorting, every section and all your settings
-- New on your phone: Join stream takes you straight into the live, and Copy copies the username
-- Change a setting or hide a seller on your phone and your PC uses it too
-- Phone pages that are open update themselves from now on. Just this once, close yours and open it again
+## New in version 2.0
+
+- New: all open PCs work together. They split the streams, so each one gets checked more often, and everyone gets every giveaway they find
+- Prizes are priced together too. One Claude works out a prize and everyone sees it, even people without Claude
+- A giveaway from another PC only gets into the good sections after your own app has checked it on Whatnot, and a big price gets a second look by another Claude, unless it's from the dev's PC or only one Claude is on
+- New PCs only join when the dev lets them in. Until then your app works like before
+- Your sign-in, your settings and your name are never shared. You can turn it off in Settings under Working together
