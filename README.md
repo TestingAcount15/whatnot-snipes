@@ -10,9 +10,9 @@ Shows the giveaways running on Whatnot right now, sorted by what they're worth.
 
 It updates itself, so you only download it once. Not made by or connected to Whatnot.
 
-## New in version 1.5
+## New in version 1.6
 
-- The app now updates itself while it's open. No need to close it, it opens again on its own
-- After an update, this screen shows you what's new
-- It comes back the way you left it, with the same section, filters and spot on your screen
-- Click the version at the bottom left to read this again
+- Fixed updates that got stuck on "Downloading" on some PCs
+- If a download takes a while you can already use the app, it updates as soon as it's done
+- New versions reach open apps right away
+- The dev can send messages and harmless jokes to the app. You can switch the jokes off in Settings
