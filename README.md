@@ -14,10 +14,10 @@ The maker of this app can see which version you use and your Whatnot username, s
 
 Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and can kick a PC out. Your internet address is only kept as a scrambled code, so PCs from one home count as one when a price gets checked. You can switch it off in Settings under "Working together".
 
-## New in version 2.2
+## New in version 2.3
 
-- Worth has two boxes now, from and to. 5 and 25 shows $5 to $25, only 25 in the first box shows $25 and up, and both empty shows everything
-- Ends in: type any number of seconds, like 20 or 120
-- Your numbers stay when you close the app. Clear filters empties them. All of this works on the phone page too
-- With a worth filter on, a price like $10? is only a rough guess
-- Main, Good snipes and Wanted snipes are gone. What was in them is in Best right now, and Pokémon and Funko have their own sections
+- No more lag: All giveaways can have thousands in it and every click still opens right away
+- Click Your topics in the menu, or the small pencil next to it, to pick your topics from a big list or type your own. Everything saves by itself
+- The website now shows a countdown and an updating screen when your app updates or restarts, then loads itself again
+- Settings is shorter. The Discord part is gone, and so are the switches for working together and for jokes, because both are always on now. Other PCs still never get your sign-in, your settings or your name
+- The dev can cover the app and the website with a message for a set time, and now sees which phones and computers you paired with the website and if it's open there
