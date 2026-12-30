@@ -12,12 +12,12 @@ New versions install themselves, so you only download it once. Not made by or co
 
 The maker of this app can see which version you use and your Whatnot username, send messages, harmless jokes and music to the app, and block a PC. Your internet address itself is never shown, only a short code for it. Jokes and music can be switched off in Settings.
 
-Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and decides which PCs may join. You can switch it off in Settings under "Working together".
+Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and can kick a PC out. Your internet address is only kept as a scrambled code, so PCs from one home count as one when a price gets checked. You can switch it off in Settings under "Working together".
 
-## New in version 2.0
+## New in version 2.1
 
-- New: all open PCs work together. They split the streams, so each one gets checked more often, and everyone gets every giveaway they find
-- Prizes are priced together too. One Claude works out a prize and everyone sees it, even people without Claude
-- A giveaway from another PC only gets into the good sections after your own app has checked it on Whatnot, and a big price gets a second look by another Claude, unless it's from the dev's PC or only one Claude is on
-- New PCs only join when the dev lets them in. Until then your app works like before
-- Your sign-in, your settings and your name are never shared. You can turn it off in Settings under Working together
+- This window now stays open until you tick the box and click Got it, so nobody misses what's new. On the phone page too
+- All running is now called All giveaways and is second in the menu. It shows every giveaway from every live, also the ones in huge lives and the ones only buyers can win, which are marked
+- Working together is automatic now. Every open app helps by itself and gets everything the others find, nobody has to be let in any more
+- PCs that send wrong things are still ignored and kicked out, and PCs from the same home count as one when a price gets checked
+- Your sign-in, your settings and your name are still never shared. You can turn it off in Settings under Working together
