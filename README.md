@@ -14,10 +14,10 @@ The maker of this app can see which version you use and your Whatnot username, s
 
 Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and can kick a PC out. Your internet address is only kept as a scrambled code, so PCs from one home count as one when a price gets checked. You can switch it off in Settings under "Working together".
 
-## New in version 2.1
+## New in version 2.2
 
-- This window now stays open until you tick the box and click Got it, so nobody misses what's new. On the phone page too
-- All running is now called All giveaways and is second in the menu. It shows every giveaway from every live, also the ones in huge lives and the ones only buyers can win, which are marked
-- Working together is automatic now. Every open app helps by itself and gets everything the others find, nobody has to be let in any more
-- PCs that send wrong things are still ignored and kicked out, and PCs from the same home count as one when a price gets checked
-- Your sign-in, your settings and your name are still never shared. You can turn it off in Settings under Working together
+- Worth has two boxes now, from and to. 5 and 25 shows $5 to $25, only 25 in the first box shows $25 and up, and both empty shows everything
+- Ends in: type any number of seconds, like 20 or 120
+- Your numbers stay when you close the app. Clear filters empties them. All of this works on the phone page too
+- With a worth filter on, a price like $10? is only a rough guess
+- Main, Good snipes and Wanted snipes are gone. What was in them is in Best right now, and Pokémon and Funko have their own sections
