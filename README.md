@@ -14,10 +14,13 @@ The maker of this app can see which version you use and your Whatnot username, s
 
 Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and can kick a PC out. Your internet address is only kept as a scrambled code, so PCs from one home count as one when a price gets checked. You can switch it off in Settings under "Working together".
 
-## New in version 2.3
+## New in version 2.4
 
-- No more lag: All giveaways can have thousands in it and every click still opens right away
-- Click Your topics in the menu, or the small pencil next to it, to pick your topics from a big list or type your own. Everything saves by itself
-- The website now shows a countdown and an updating screen when your app updates or restarts, then loads itself again
-- Settings is shorter. The Discord part is gone, and so are the switches for working together and for jokes, because both are always on now. Other PCs still never get your sign-in, your settings or your name
-- The dev can cover the app and the website with a message for a set time, and now sees which phones and computers you paired with the website and if it's open there
+- Giveaways that ended are gone right away in every tab, in the app and on the phone. The next one takes that spot and nothing else on your screen moves
+- Worth with only the first number typed shows everything from there up, most valuable first. You can still pick another Sort
+- If your people number or the tab hides bigger ones, a button says how many and shows them with one click
+- New filter: Hide ones you can't join. It leaves out giveaways only buyers can win and ones from another country
+- Those say it in red now, like Only people in Canada can win, and gift cards from there show CA$5 or A$5, not $5
+- The Worth numbers stay the way you typed them, they don't swap any more
+- Phone: the Filters box isn't cut off any more, the list always loads more when you scroll down, and it's up to date right away when you come back from Whatnot
+- A click always opens the giveaway you aimed at, also when the list moves right then
