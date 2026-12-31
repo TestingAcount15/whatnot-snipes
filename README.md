@@ -16,13 +16,6 @@ Open apps work together: they tell each other which giveaways are running and wh
 
 What the open apps find also shows up on one website for phones: https://snipes.jsckrandh.workers.dev. It's the same page for everyone, but it only opens on phones that scanned the code in the app once (Connect phone). Filters, topics and hidden sellers stay on the phone they were set on. If you turn on notifications there, the website keeps them so it can pick what to send you.
 
-## New in version 2.5
+## New in version 2.6
 
-- The website is one page for everyone now. It only opens on phones that scanned the code in Connect phone once, so only people with Whatnot Snipes get in. The link alone shows nothing
-- Your PC can be off. As long as anyone has Whatnot Snipes open, the website shows what their PC finds
-- When nobody has it open, the website says "No one is running right now", and fills up by itself as soon as someone starts
-- Your filters, topics, limits, hidden sellers and notifications are saved on your own phone. Nobody else sees them, and nobody else's change yours
-- A phone that was already connected gets in by itself, keeps its notifications and gets your PC's settings once
-- Connect phone shows the code that lets your phone in and puts your PC's settings on it. Scan it again when you want them on your phone again. For a browser on a computer, copy the link there
-- Phone: tap the new arrow at the top right and the search, the filters and the tabs fold away. Only the section's name stays, so the Join buttons sit right at the top, also on split screen
-- Phone: Settings has Safe taps now. Switch it on and the Hide and Clear filters buttons are gone, so a wrong tap changes nothing
+- New section at the top of the gift cards: All Giftcards. Every Whatnot gift card that's running right now in one place, in the app and on the website. Amazon, Visa and the others stay in Other gift cards
