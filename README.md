@@ -10,17 +10,19 @@ Shows the giveaways running on Whatnot right now, sorted by what they're worth.
 
 New versions install themselves, so you only download it once. Not made by or connected to Whatnot.
 
-The maker of this app can see which version you use and your Whatnot username, send messages, harmless jokes and music to the app, and block a PC. Your internet address itself is never shown, only a short code for it. Jokes and music can be switched off in Settings.
+The maker of this app can see which version you use and your Whatnot username, send messages, harmless jokes and music to the app, and block a PC. Your internet address itself is never shown, only a short code for it.
 
-Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and can kick a PC out. Your internet address is only kept as a scrambled code, so PCs from one home count as one when a price gets checked. You can switch it off in Settings under "Working together".
+Open apps work together: they tell each other which giveaways are running and what prizes are worth. Your sign-in, your settings and your name are never part of that. The maker sees how many streams your PC watches, if Claude is on and how many prizes it priced, and can kick a PC out. Your internet address is only kept as a scrambled code, so PCs from one home count as one when a price gets checked.
 
-## New in version 2.4
+What the open apps find also shows up on one website for phones: https://snipes.jsckrandh.workers.dev. It's the same page for everyone, but it only opens on phones that scanned the code in the app once (Connect phone). Filters, topics and hidden sellers stay on the phone they were set on. If you turn on notifications there, the website keeps them so it can pick what to send you.
 
-- Giveaways that ended are gone right away in every tab, in the app and on the phone. The next one takes that spot and nothing else on your screen moves
-- Worth with only the first number typed shows everything from there up, most valuable first. You can still pick another Sort
-- If your people number or the tab hides bigger ones, a button says how many and shows them with one click
-- New filter: Hide ones you can't join. It leaves out giveaways only buyers can win and ones from another country
-- Those say it in red now, like Only people in Canada can win, and gift cards from there show CA$5 or A$5, not $5
-- The Worth numbers stay the way you typed them, they don't swap any more
-- Phone: the Filters box isn't cut off any more, the list always loads more when you scroll down, and it's up to date right away when you come back from Whatnot
-- A click always opens the giveaway you aimed at, also when the list moves right then
+## New in version 2.5
+
+- The website is one page for everyone now. It only opens on phones that scanned the code in Connect phone once, so only people with Whatnot Snipes get in. The link alone shows nothing
+- Your PC can be off. As long as anyone has Whatnot Snipes open, the website shows what their PC finds
+- When nobody has it open, the website says "No one is running right now", and fills up by itself as soon as someone starts
+- Your filters, topics, limits, hidden sellers and notifications are saved on your own phone. Nobody else sees them, and nobody else's change yours
+- A phone that was already connected gets in by itself, keeps its notifications and gets your PC's settings once
+- Connect phone shows the code that lets your phone in and puts your PC's settings on it. Scan it again when you want them on your phone again. For a browser on a computer, copy the link there
+- Phone: tap the new arrow at the top right and the search, the filters and the tabs fold away. Only the section's name stays, so the Join buttons sit right at the top, also on split screen
+- Phone: Settings has Safe taps now. Switch it on and the Hide and Clear filters buttons are gone, so a wrong tap changes nothing
